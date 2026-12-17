@@ -10,7 +10,7 @@ Program Studi Teknologi Informasi, UIN Antasari Banjarmasin.
 | Komponen | Keterangan |
 |---|---|
 | Nama | Rahman Nor Fauzan |
-| NIM | 240104040145 |
+| NIM | 24******* |
 | Kelas | TI 24A |
 | Mata Kuliah | Praktikum Pemrograman Mobile (`PTI23043`, 1 SKS) |
 | Pertemuan / Modul | Praktikum 06 |
